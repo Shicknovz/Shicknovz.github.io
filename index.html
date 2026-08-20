@@ -1,0 +1,992 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio - Wemerson Dutra</title>
+
+  <!--
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon">
+
+  <!--
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!--
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!--
+    - #MAIN
+  -->
+
+  <main>
+
+    <!--
+      - #SIDEBAR
+    -->
+
+    <aside class="sidebar" data-sidebar>
+
+      <div class="sidebar-info">
+
+        <figure class="avatar-box">
+          <img src="./assets/images/my-avatar.png" alt="Wemerson Dutra" width="80">
+        </figure>
+
+        <div class="info-content">
+          <h1 class="name" title="Wemerson Dutra">Wemerson Dutra</h1>
+
+          <p class="title">Desenvolvedor Fullstack</p>
+        </div>
+
+        <button class="info_more-btn" data-sidebar-btn>
+          <span>Mostrar Contatos</span>
+
+          <ion-icon name="chevron-down"></ion-icon>
+        </button>
+
+      </div>
+
+      <div class="sidebar-info_more">
+
+        <div class="separator"></div>
+
+        <ul class="contacts-list">
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="mail-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">E-mail</p>
+
+              <a href="mailto:wemer121@gmail.com" class="contact-link">wemer121@gmail.com</a>
+            </div>
+
+          </li>
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="phone-portrait-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Telefone</p>
+
+              <a href="tel:+12133522795" class="contact-link">+55 (61)9 8153-8329</a>
+            </div>
+
+
+          <li class="contact-item">
+
+            <div class="icon-box">
+              <ion-icon name="location-outline"></ion-icon>
+            </div>
+
+            <div class="contact-info">
+              <p class="contact-title">Localização</p>
+
+              <address>Brasília, Distrito Federal, BR</address>
+            </div>
+
+          </li>
+
+        </ul>
+
+        <div class="separator"></div>
+
+        <ul class="social-list">
+
+          <li class="social-item">
+            <a href="https://www.linkedin.com/in/wemerson-dutra-0bb833317/" class="social-link">
+              <ion-icon name="logo-LinkedIn"></ion-icon>
+            </a>
+          </li>
+
+          <li class="social-item">
+            <a href="https://github.com/Shicknovz" class="social-link">
+              <ion-icon name="logo-gitHub"></ion-icon>
+            </a>
+          </li>
+
+
+        </ul>
+
+      </div>
+
+    </aside>
+
+
+    <!--
+      - #main-content
+    -->
+
+    <div class="main-content">
+
+      <!--
+        - #NAVBAR
+      -->
+
+      <nav class="navbar">
+
+        <ul class="navbar-list">
+
+          <li class="navbar-item">
+            <button class="navbar-link active" data-nav-link>Sobre</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Currículo</button>
+          </li>
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Portfólio</button>
+          </li>
+
+
+          <li class="navbar-item">
+            <button class="navbar-link" data-nav-link>Contato</button>
+          </li>
+
+        </ul>
+
+      </nav>
+
+
+      <!--
+        - #ABOUT
+      -->
+
+      <article class="about active" data-page="sobre">
+
+        <header>
+          <h2 class="h2 article-title">Sobre mim</h2>
+        </header>
+
+        <section class="about-text">
+          <p>
+            Sou um profissional que atua na área de Tecnologia da Informação, sou de Brasília, Distrito Federal, meu foco é desenvolvimento de sistemas web, também tenho experiência com desenvolvimento de aplicativos móveis,  sustentação de ERPs e gerenciamento de bancos de dados relacionais 
+(Oracle/PL-SQL e SQL Server). 
+          </p>
+
+          <p>
+            Meu trabalho é construir sistemas e sites que sejam funcionais e fáceis de usar e ao mesmo tempo atraente e minimalista. 
+            Meu objetivo é transmitir a mensagem e identidade do cliente de maneira mais criativa possível. Já criei sistemas para empresas de diversos segmentos, como saúde, educação, logística e varejo.
+          </p>
+        </section>
+
+
+        <!--
+          - service
+        -->
+
+        <section class="service">
+
+          <h3 class="h3 service-title">Habilidades</h3>
+
+          <ul class="service-list">
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-design.svg" alt="ícone de design" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">HTML</h4>
+
+                <p class="service-item-text">
+                  Estruturação semântica de páginas WEB.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-dev.svg" alt="ícone de desenvolvimento web" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">PHP</h4>
+
+                <p class="service-item-text">
+                  Desenvolvimento de sites de alta qualidade a um nível profissional.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-app.svg" alt="ícone de aplicativos móveis" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">JAVASCRIPT</h4>
+
+                <p class="service-item-text">
+                  Interatividade e lógica no navegador.
+                </p>
+              </div>
+
+            </li>
+
+            <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/icon-photo.svg" alt="ícone de câmera" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">SQL</h4>
+
+                <p class="service-item-text">
+                  Modelagem e consulta de bancos de dados.
+                </p>
+              </div>
+
+            </li>
+
+                        <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/node.svg" alt="ícone do node" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">NODE.JS</h4>
+
+                <p class="service-item-text">
+                  APIs e back-end em JavaScript.
+                </p>
+              </div>
+
+            </li>
+
+                        <li class="service-item">
+
+              <div class="service-icon-box">
+                <img src="./assets/images/type.svg" alt="ícone de aplicativos móveis" width="40">
+              </div>
+
+              <div class="service-content-box">
+                <h4 class="h4 service-item-title">TYPESCRIPT</h4>
+
+                <p class="service-item-text">
+                  Tipagem estática para código mais seguro.
+                </p>
+              </div>
+
+            </li>
+
+
+
+          </ul>
+
+        </section>
+
+
+       
+
+          </ul>
+
+        </section>
+
+
+        <!--
+          - testimonials modal
+        -->
+
+        <div class="modal-container" data-modal-container>
+
+          <div class="overlay" data-overlay></div>
+
+          <section class="testimonials-modal">
+
+            <button class="modal-close-btn" data-modal-close-btn>
+              <ion-icon name="close-outline"></ion-icon>
+            </button>
+
+            <div class="modal-img-wrapper">
+              <figure class="modal-avatar-box">
+                <img src="./assets/images/avatar-1.png" alt="Daniel lewis" width="80" data-modal-img>
+              </figure>
+
+              <img src="./assets/images/icon-quote.svg" alt="ícone de citação">
+            </div>
+
+            <div class="modal-content">
+
+              <h4 class="h3 modal-title" data-modal-title>Daniel lewis</h4>
+
+              <time datetime="2021-06-14">14 de Junho, 2021</time>
+
+              <div data-modal-text>
+                <p>
+                  Richard foi contratado para criar uma identidade corporativa. Ficamos muito satisfeitos com o trabalho realizado. 
+                  Ele tem muita experiência e se preocupa muito com as necessidades do cliente. Lorem ipsum dolor sit amet, 
+                  ullamcous cididt consectetur adipiscing elit, seds do et eiusmod tempor incididunt ut laborels dolore magnarels alia.
+                </p>
+              </div>
+
+            </div>
+
+          </section>
+
+        </div>
+
+
+        <!--
+          - clients
+        -->
+
+        <section class="clients">
+
+          <h3 class="h3 clients-title">Clientes</h3>
+
+          <ul class="clients-list has-scrollbar">
+
+            <li class="clients-item">
+              <a href="https://platinumbeneficios.com.br/">
+                <img src="./assets/images/logo-1-color.png" alt="logotipo do cliente">
+              </a>
+            </li>
+
+
+            <li class="clients-item">
+              <a href="https://www.quallityprosaude.com.br/">
+                <img src="./assets/images/logo-3-color.png" alt="logotipo do cliente">
+              </a>
+            </li>
+
+            <li class="clients-item">
+              <a href="https://www.mantevida.com.br/">
+                <img src="./assets/images/logo-4-color.png" alt="logotipo do cliente">
+              </a>
+            </li>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!--
+        - #RESUME
+      -->
+
+      <article class="resume" data-page="currículo">
+
+        <header>
+          <h2 class="h2 article-title">Currículo</h2>
+        </header>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Educação</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Análise e Desenvolvimento de Sistemas</h4>
+
+              <span>2024 — 2026</span>
+
+              <p class="timeline-text">
+                Graduação em Análise e Desenvolvimento de Sistemas, com foco em desenvolvimento web e mobile, banco de dados e segurança da informação.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Inglês Intermediário</h4>
+
+              <span>2006 — 2009</span>
+
+              <p class="timeline-text">
+                Curso Técnico voltado a linguagens, gramática, conversação e escrita, com foco em comunicação oral e escrita.
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Técnico de Informática</h4>
+
+              <span>2006 — 2009</span>
+
+              <p class="timeline-text">
+               Curso Técnico voltado a manutenção de computadores, redes e programação, com foco em desenvolvimento web.
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="timeline">
+
+          <div class="title-wrapper">
+            <div class="icon-box">
+              <ion-icon name="book-outline"></ion-icon>
+            </div>
+
+            <h3 class="h3">Experiência</h3>
+          </div>
+
+          <ol class="timeline-list">
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Analista de Sistemas</h4>
+
+              <span>2024 — Presente</span>
+
+              <p class="timeline-text">
+              Atuo na sustentação e suporte especializado do sistema ERP Facplan e plataforma Webplan, executo rotinas e scripts em PL/SQL (Oracle DB) para resolução de chamados, destravamento de módulos e validação de regras de negócio, vivencio a parte de homologação de sistemas web, geração de credenciais, comunicação técnica, implementação de Sistema em maquinas internas e externas, testo funcionalidades, gero senhas e relatórios diversos, atendo chamados via GLPI. Acesso e presto suporte via Anydesk, RDC e UltraVNC. 
+              </p>
+
+            </li>
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Assistente Administrativo</h4>
+
+              <span>2023 — 2025</span>
+
+              <p class="timeline-text">
+Atuei na estruturação de dados operacionais em planilhas, controle de estoque, organização de documentos e pastas, confecção e edição de documentos e laudos. Verificação e validação de documentos em sistemas externos. 
+              </p>
+
+            </li>
+
+            
+
+            <li class="timeline-item">
+
+              <h4 class="h4 timeline-item-title">Militar</h4>
+
+              <span>2019 — 2021</span>
+
+              <p class="timeline-text">
+Atuei como suporte administrativo interno, edição e criação de planilhas, escala de serviços, documentos e mementos da organização. Vivência com arquivamento e organização de documentos, digitação de comprovantes e declarações diversas. 
+              </p>
+
+            </li>
+
+          </ol>
+
+        </section>
+
+        <section class="skill">
+
+          <h3 class="h3 skills-title">Minhas habilidades</h3>
+
+          <ul class="skills-list content-card">
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Desenvolvimento Web</h5>
+                <data value="90">90%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 90%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">HTML e CSS</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Oracle/PL-SQL e SQL Server</h5>
+                <data value="70">70%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 70%;"></div>
+              </div>
+
+            </li>
+
+            <li class="skills-item">
+
+              <div class="title-wrapper">
+                <h5 class="h5">Apis e Integrações</h5>
+                <data value="80">80%</data>
+              </div>
+
+              <div class="skill-progress-bg">
+                <div class="skill-progress-fill" style="width: 80%;"></div>
+              </div>
+
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!--
+        - #PORTFOLIO
+      -->
+
+      <article class="portfolio" data-page="portfólio">
+
+        <header>
+          <h2 class="h2 article-title">Portfólio</h2>
+        </header>
+
+        <section class="projects">
+
+          <ul class="filter-list">
+
+            <li class="filter-item">
+              <button data-filter-btn>Aplicativos</button>
+            </li>
+
+            <li class="filter-item">
+              <button data-filter-btn>Desenvolvimento web</button>
+            </li>
+
+          </ul>
+
+          <div class="filter-select-box">
+
+            <button class="filter-select" data-select>
+
+              <div class="select-value" data-selecct-value>Selecionar categoria</div>
+
+              <div class="select-icon">
+                <ion-icon name="chevron-down"></ion-icon>
+              </div>
+
+            </button>
+
+              <li class="select-item">
+                <button data-select-item>Web design</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Aplicativos</button>
+              </li>
+
+              <li class="select-item">
+                <button data-select-item>Desenvolvimento web</button>
+              </li>
+
+            </ul>
+
+          </div>
+
+          <ul class="project-list">
+
+            <li class="project-item active" data-filter-item data-category="desenvolvimento web">
+              <a href="https://qsim.mantevida.com.br">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/qsim.png" alt="finance" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">QSIM</h3>
+
+                <p class="project-category">Sistema de Internações</p>
+
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="desenvolvimento web">
+              <a href="https://quallityhub.mantevida.com.br/">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/hub.png" alt="orizon" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Quallity Hub</h3>
+
+                <p class="project-category">Sistema de Envio de E-mails e Vendas</p>
+
+              </a>
+            </li>
+
+                        <li class="project-item active" data-filter-item data-category="desenvolvimento web">
+              <a href="https://dscursos.shop/">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/ds.png" alt="dsm." loading="lazy">
+                </figure>
+
+                <h3 class="project-title">DS CURSOS</h3>
+
+                <p class="project-category">Plataforma de Cursos Online</p>
+
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="desenvolvimento web">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/park.png" alt="fundo" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Wemin Park</h3>
+
+                <p class="project-category">Sistema de Gestão de Estacionamento</p>
+
+              </a>
+            </li>
+
+            <li class="project-item active" data-filter-item data-category="aplicativos">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/autogest.png" alt="brawlhalla" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">AutoGest</h3>
+
+                <p class="project-category">Gestão Inteligente para Oficinas</p>
+
+              </a>
+            </li>
+
+
+            <li class="project-item active" data-filter-item data-category="desenvolvimento web">
+              <a href="#">
+
+                <figure class="project-img">
+                  <div class="project-item-icon-box">
+                    <ion-icon name="eye-outline"></ion-icon>
+                  </div>
+
+                  <img src="./assets/images/hub2.png" alt="arrival" loading="lazy">
+                </figure>
+
+                <h3 class="project-title">Hub de Aplicações</h3>
+
+                <p class="project-category">Sistema de Gestão de Aplicações Internas</p>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!--
+        - #BLOG
+      -->
+
+      <article class="blog" data-page="blog">
+
+        <header>
+          <h2 class="h2 article-title">Blog</h2>
+        </header>
+
+        <section class="blog-posts">
+
+          <ul class="blog-posts-list">
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-1.jpg" alt="Conferências de design em 2022" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 de Fev, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Conferências de design em 2022</h3>
+
+                  <p class="blog-text">
+                    Veritatis et quasi architecto beatae vitae dicta sunt, explicabo.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-2.jpg" alt="As melhores fontes para cada designer" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 de Fev, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Melhores fontes para qualquer designer</h3>
+
+                  <p class="blog-text">
+                    Sed ut perspiciatis, nam libero tempore, cum soluta nobis est eligendi.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-3.jpg" alt="Design digest #80" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 de Fev, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Design digest #80</h3>
+
+                  <p class="blog-text">
+                    Excepteur sint occaecat cupidatat no proident, quis nostrum exercitationem ullam corporis suscipit.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-4.jpg" alt="Interações de UI da semana" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 de Fev, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Interações de UI da semana</h3>
+
+                  <p class="blog-text">
+                    Enim ad minim veniam, consectetur adipiscing elit, quis nostrud exercitation ullamco laboris nisi.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-5.jpg" alt="A arte esquecida do espaçamento" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 de Fev, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">A Arte Esquecida Do Espaçamento</h3>
+
+                  <p class="blog-text">
+                    Maxime placeat, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+            <li class="blog-post-item">
+              <a href="#">
+
+                <figure class="blog-banner-box">
+                  <img src="./assets/images/blog-6.jpg" alt="Design digest #79" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">Design</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="2022-02-23">23 de Fev, 2022</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">Design Digest #79</h3>
+
+                  <p class="blog-text">
+                    Optio cumque nihil impedit uo minus quod maxime placeat, velit esse cillum.
+                  </p>
+
+                </div>
+
+              </a>
+            </li>
+
+          </ul>
+
+        </section>
+
+      </article>
+
+
+      <!--
+        - #CONTACT
+      -->
+
+      <article class="contact" data-page="contato">
+
+        <header>
+          <h2 class="h2 article-title">Contato</h2>
+        </header>
+
+        <section class="mapbox" data-mapbox>
+          <figure>
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d959.7743834567588!2d-47.89289623641467!3d-15.79881036513727!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1spt-BR!2sbr!4v1787231874760!5m2!1spt-BR!2sbr" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </figure>
+        </section>
+
+        <section class="contact-form">
+
+          <h3 class="h3 form-title">Formulário de Contato</h3>
+
+          <form action="https://formspree.io/f/mzepozjw" method="POST" class="form" data-form>
+
+            <div class="input-wrapper">
+              <input type="text" name="fullname" class="form-input" placeholder="Nome completo" required data-form-input>
+
+              <input type="email" name="email" class="form-input" placeholder="Endereço de e-mail" required data-form-input>
+            </div>
+
+            <textarea name="message" class="form-input" placeholder="Sua mensagem" required data-form-input></textarea>
+
+            <button class="form-btn" type="submit" disabled data-form-btn>
+              <ion-icon name="paper-plane"></ion-icon>
+              <span>Enviar mensagem</span>
+            </button>
+
+          </form>
+
+        </section>
+
+      </article>
+
+    </div>
+
+  </main>
+
+  <!--
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!--
+    - ionicon link
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+
+</body>
+
+</html>
